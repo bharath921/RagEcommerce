@@ -1,0 +1,8 @@
+streamlit==1.40.0
+pandas
+numpy
+databricks-sql-connector[pyarrow]
+python-dotenv
+sentence-transformers
+rank-bm25
+openai

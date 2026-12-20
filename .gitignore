@@ -1,0 +1,7 @@
+.env
+.rag_ecommerce/
+venv/
+__pycache__/
+*.pyc
+*.share
+.DS_Store
