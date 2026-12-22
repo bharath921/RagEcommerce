@@ -1,8 +1,7 @@
 streamlit==1.40.0
 pandas
-numpy
+tabulate
 databricks-sql-connector[pyarrow]
+databricks-ai-search
 python-dotenv
-sentence-transformers
-rank-bm25
 openai
